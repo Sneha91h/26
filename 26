@@ -1,0 +1,34 @@
+#include<stdio.h>
+int main() {
+float batting_avg,bowling_avg,
+strike_rate;
+char grade;
+//Input performance metrics
+printf("Enter batting average:");
+scanf("%f",&batting_avg);
+printf("enter bowling average");
+scanf("%d",&bowling_average);
+printf("enter strike rate");
+scanf("%f",&strike_rate);
+
+//evaluate grade based on batting average 
+if(batting_avg>=50){ 
+grade="A";
+}
+else if(batting_avg>=40){
+grade='B';
+}
+else if(batting_avg>=30){
+grade="C";
+}
+else{
+grade="D";
+}
+//Display results 
+printf("\nCricketors performance:\n");
+printf("batting average:%2f\n",batting_avg);
+printf("bowling average:%2f\n",bowling_avg);
+printf("strike rate:%2f\n", strike_rate);
+printf("grade:%c\n",grade);
+return 0;
+}
